@@ -1,0 +1,44 @@
+body {
+    background-color: rgb(35, 185, 255);
+    font: normal 15pt Arial;
+    text-align: center;
+    align-items: center;
+}
+header {
+    color: white;
+    text-align: center;
+}
+section {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    width: 500px;
+    margin: auto;
+    box-shadow: 3px 3px 10px rgba(0, 0, 0, 0.363);
+}
+footer {
+    color: white;
+    text-align: center;
+    font-style: italic;
+}
+#txtano {
+    width: 150px;
+    height: 15px;
+    border-radius: 100px;
+    padding-left: 5px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+}
+#foto {
+    width: 250px;
+    height: 250px;
+}
+#butao {
+    width: 100px;
+    height: 30px;
+    font: bold 15px Arial;
+    color: white; 
+    background-color: rgb(24, 24, 255);
+    border: 0px;
+    border-radius: 20px;
+}
